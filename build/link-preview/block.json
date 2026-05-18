@@ -1,0 +1,65 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "b35/link-preview",
+  "version": "0.1.0",
+  "title": "Link Preview",
+  "category": "embed",
+  "description": "Display a social-style preview card for any URL.",
+  "keywords": [
+    "link",
+    "preview",
+    "card",
+    "embed",
+    "unfurl"
+  ],
+  "supports": {
+    "html": false,
+    "align": [
+      "wide"
+    ]
+  },
+  "attributes": {
+    "url": {
+      "type": "string",
+      "default": ""
+    },
+    "title": {
+      "type": "string",
+      "default": ""
+    },
+    "description": {
+      "type": "string",
+      "default": ""
+    },
+    "image": {
+      "type": "string",
+      "default": ""
+    },
+    "domain": {
+      "type": "string",
+      "default": ""
+    },
+    "size": {
+      "type": "string",
+      "default": "large",
+      "enum": [
+        "small",
+        "large",
+        "xlarge"
+      ]
+    }
+  },
+  "example": {
+    "attributes": {
+      "url": "https://example.com",
+      "title": "Example Domain",
+      "description": "This domain is for use in illustrative examples in documents.",
+      "image": "",
+      "domain": "example.com"
+    }
+  },
+  "textdomain": "b35-link-preview",
+  "editorScript": "file:./index.js",
+  "style": "file:./style-index.css"
+}
