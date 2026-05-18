@@ -1,0 +1,13 @@
+{
+    "name": "bramesposito/b35-link-preview",
+    "description": "Renders social-style link preview cards via a Gutenberg block",
+    "type": "wordpress-plugin",
+    "license": "MIT",
+    "minimum-stability": "dev",
+    "require": {},
+    "keywords": [
+        "wordpress",
+        "plugin"
+    ],
+    "homepage": "https://github.com/BramEsposito/b35-link-preview"
+}
